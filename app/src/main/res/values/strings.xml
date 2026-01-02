@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">CookSearch</string>
+    <string name="screen_title">Extracteur de recettes Instagram</string>
+    <string name="screen_subtitle">Collez ou partagez un Reel, on extrait et on sauvegarde la recette dans Firebase.</string>
+    <string name="reel_url_hint">Lien du Reel partagé</string>
+    <string name="extract_button_label">Extraire la recette</string>
+    <string name="ingredients_label">Ingrédients</string>
+    <string name="steps_label">Étapes</string>
+    <string name="save_button_label">Enregistrer dans Firebase</string>
+    <string name="recipe_title_placeholder">Pas de recette extraite pour le moment</string>
+    <string name="recipe_source_placeholder">Ajoute un lien Instagram</string>
+    <string name="ingredients_placeholder">Collez un lien pour récupérer les ingrédients.</string>
+    <string name="steps_placeholder">Les étapes apparaîtront ici.</string>
+    <string name="status_placeholder">Prêt à extraire une recette.</string>
+    <string name="status_saving">Enregistrement sur Firebase…</string>
+    <string name="status_saved">Recette sauvegardée !</string>
+    <string name="status_extraction_failed">Extraction impossible, vérifiez le lien du Reel.</string>
+    <string name="status_missing_link">Ajoutez un lien de Reel Instagram avant de continuer.</string>
+</resources>
